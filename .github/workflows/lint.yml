@@ -10,7 +10,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: Lint Markdown
-        uses: creyD/prettier_action@8c18391fdc98ed0d884c6345f03975edac71b8f0 # v4.6
+        uses: creyD/prettier_action@e1a57455a9970a68d6e4aa48d8310f842daa777c # v4.7.0
         with:
           prettier_options: -c --ignore-unknown ./content/
           dry: "true"
